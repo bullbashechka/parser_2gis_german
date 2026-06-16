@@ -1,0 +1,49 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+dist/
+.vscode/
+.idea/
+*.egg-info/
+.pytest_cache/
+build/
+.tox/
+.mypy_cache/
+
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*.env
+secrets.*
+*.secret
+*.secrets
+config.local.*
+credentials.*
+*credentials*.json
+*token*.json
+*token*.txt
+service_account*.json
+
+# Telegram bot
+bot_token.txt
+*.session
+*.session-journal
+bot/stub_output.json
+bot/errors.log
+result_smoke.csv
+
+# Local data / logs
+*.log
+logs/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+**/.DS_Store
